@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>וַיּוֹצֵא אֹתוֹ הַחוּצָה — משימה אינטראקטיבית</title>
+<meta name="description" content="מסע אינטראקטיבי בעקבות שלושת פירושי רש״י לביטוי ויוצא אותו החוצה, בראשית ט״ו.">
+<meta name="theme-color" content="#14365e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2314365e'/%3E%3Cpath fill='%23b0bd21' d='M50 12l7 24 25 2-19 16 7 25-20-14-20 14 7-25-19-16 25-2z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="starfield" aria-hidden="true"></div>
+<div class="world-glow world-glow-one" aria-hidden="true"></div>
+<div class="world-glow world-glow-two" aria-hidden="true"></div>
+
+<header id="topbar" class="app-header">
+  <div class="header-main">
+    <div class="header-nav" aria-label="ניווט עליון">
+      <button class="nav-btn" id="homeBtn" type="button" aria-label="חזרה לעמוד הבית">
+        <img src="assets/icon-home.png" alt="">
+      </button>
+    </div>
+
+    <div class="header-center">
+      <div class="header-kicker">תנ״ך · מסע אינטראקטיבי בעקבות פירושי רש״י</div>
+      <div class="header-title" id="headerTitle">וַיּוֹצֵא אֹתוֹ הַחוּצָה</div>
+    </div>
+
+    <div class="header-brand">
+      <div class="logo-shell">
+        <img class="amit-logo" src="assets/logo-amit.png" alt="רשת אמית">
+      </div>
+    </div>
+  </div>
+
+  <div class="header-status">
+    <div class="topbar-question" id="topbarQuestion">ברוכים הבאים למסע</div>
+    <div class="progress-shell" aria-label="התקדמות במשימה">
+      <span class="progress-label">התקדמות במסע</span>
+      <div class="progress-dots" id="progressDots"></div>
+    </div>
+  </div>
+</header>
+
+<main id="app" role="main"></main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
